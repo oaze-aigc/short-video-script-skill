@@ -1,0 +1,7 @@
+name: short_video_script
+version: 0.1.0
+trigger: 帮我写短视频脚本
+description: 短视频脚本——把一个想法写成能直接开拍的短视频脚本：分镜、口播词、画面、字幕、时长逐段对齐。按短视频的注意力曲线设计——前3秒留人，中段给信息密度，结尾给互动或反转。
+language: zh-CN
+license: MIT
+author: oaze-aigc
